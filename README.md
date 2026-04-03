@@ -15,8 +15,7 @@
 
 ## 🗂️ Projects
 
-### 1. ⭐ Superstore Customer Analyst
-> **[File too large for direct upload — view on portfolio](https://adamsportofolio.netlify.app/#projects)**
+### 1. ⭐ [Superstore Customer Analyst](https://drive.google.com/file/d/1Cm_-bsMYUczeW80qkhNNgX2xxKJhqsP9/view?usp=sharing)
 
 Comprehensive customer analysis on the Superstore dataset covering:
 - Customer segmentation & profiling
@@ -25,6 +24,8 @@ Comprehensive customer analysis on the Superstore dataset covering:
 - Interactive Power BI dashboard
 
 **Tools Used:** SQL · Python · Power BI · Excel · R
+
+📄 **[Download / View PDF via Google Drive](https://drive.google.com/file/d/1Cm_-bsMYUczeW80qkhNNgX2xxKJhqsP9/view?usp=sharing)**
 
 ---
 
